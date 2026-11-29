@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="RastaWise/RastaWise.vcxproj" />
+  <Project Path="RastaWise/RastaWise.vcxproj" Id="5a85e463-c89c-474b-a540-7b90fef9d04c" />
 </Solution>

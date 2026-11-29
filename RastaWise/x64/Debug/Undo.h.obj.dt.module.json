@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Undo.obj",
+            "outputs": [
+                "x64\\Debug\\Undo.h.obj.dt.module.json",
+                "x64\\Debug\\Undo.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
